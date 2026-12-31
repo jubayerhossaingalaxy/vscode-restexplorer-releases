@@ -12,6 +12,13 @@
 
 ---
 
+## 🚀 0.1.13 — 2026-12-31
+
+### 🐛 Fixed
+- Response tab and Activity Bar now use the new orange REST Explorer icon.
+
+---
+
 ## 🚀 0.1.12 — 2026-12-31
 
 ### ✨ Improved
