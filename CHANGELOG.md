@@ -5,6 +5,12 @@ All notable changes to REST Explorer are documented in this file. The format fol
 [Semantic Versioning](https://semver.org/).
 
 
+## 0.1.9 — 2026-12-31
+
+- More resource links (Releases, Issues, Changelog, License) via the public
+  releases repository.
+
+
 ## 0.1.8 — 2026-12-31
 
 - Icon corners fully transparent (black background removed).
