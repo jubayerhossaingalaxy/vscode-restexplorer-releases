@@ -12,6 +12,13 @@
 
 ---
 
+## 🚀 0.1.14 — 2026-12-31
+
+### ➕ Added
+- **Format Document** and **Format Selection** commands in the Command Palette and editor right-click menu, powered by the built-in `.http` / `.rest` formatter.
+
+---
+
 ## 🚀 0.1.13 — 2026-12-31
 
 ### 🐛 Fixed
