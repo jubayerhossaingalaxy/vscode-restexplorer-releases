@@ -1,28 +1,42 @@
+<div align="center">
+
+<img src="images/banner.png" alt="REST Explorer — free REST API client for VS Code" />
+
 # REST Explorer — Releases
 
-Public VSIX releases of **REST Explorer**, a VS Code extension to explore, send
-and inspect REST APIs from plain-text `.http` / `.rest` files: CodeLens send,
-rich response viewer, environments and variables, request history, GraphQL,
-Swagger/OpenAPI import, and code snippet generation.
+**Free REST API client & HTTP request tester for VS Code** — a Postman alternative
+inside your editor. Send requests from `.http` / `.rest` files, explore JSON
+responses, use environments & variables, GraphQL, OpenAPI import, code snippets.
 
-## Install
+[![Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Install-F97316?style=for-the-badge)](https://marketplace.visualstudio.com/items?itemName=jubayerhossaingalaxy.vscode-restexplorer)
+[![Releases](https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github)](https://github.com/jubayerhossaingalaxy/vscode-restexplorer-releases/releases)
+[![Issues](https://img.shields.io/badge/Report-Issue-EF4444?style=for-the-badge)](https://github.com/jubayerhossaingalaxy/vscode-restexplorer-releases/issues)
 
-1. Download `vscode-restexplorer-0.1.0.vsix` from the latest release.
-2. In VS Code: Extensions view → `...` menu → **Install from VSIX...** → pick the file.
-3. Or from a terminal: `code --install-extension vscode-restexplorer-0.1.0.vsix`
+</div>
+
+## 📥 Install
+
+**Easiest:** install from the
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=jubayerhossaingalaxy.vscode-restexplorer).
+
+**Or VSIX:** download the `.vsix` from the
+[latest release](https://github.com/jubayerhossaingalaxy/vscode-restexplorer-releases/releases/latest),
+then in VS Code: Extensions view → `...` menu → **Install from VSIX...**
 
 Requires VS Code `^1.150.0`.
 
-## Verify download
+## 🔗 Links
 
-Each release includes a `.sha256` file. Check it before installing:
+- 🛒 [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=jubayerhossaingalaxy.vscode-restexplorer)
+- 📦 [All releases](https://github.com/jubayerhossaingalaxy/vscode-restexplorer-releases/releases)
+- 🐛 [Issues & feature requests](https://github.com/jubayerhossaingalaxy/vscode-restexplorer-releases/issues)
+- 📝 [Changelog](CHANGELOG.md)
+- 📄 [License](LICENSE)
+
+## 🔐 Verify download
+
+Each release includes a `.sha256` file:
 
 ```bash
-sha256sum -c vscode-restexplorer-0.1.0.vsix.sha256
+sha256sum -c vscode-restexplorer-<version>.vsix.sha256
 ```
-
-## Source
-
-REST Explorer is a continuation of the MIT-licensed
-[REST Client](https://github.com/Huachao/vscode-restclient) extension.
-The source repository is private; this repository only carries release packages.
