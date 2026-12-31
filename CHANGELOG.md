@@ -5,6 +5,11 @@ All notable changes to REST Explorer are documented in this file. The format fol
 [Semantic Versioning](https://semver.org/).
 
 
+## 0.1.10 — 2026-12-31
+
+- Icon edge fringe removed completely.
+
+
 ## 0.1.9 — 2026-12-31
 
 - More resource links (Releases, Issues, Changelog, License) via the public
