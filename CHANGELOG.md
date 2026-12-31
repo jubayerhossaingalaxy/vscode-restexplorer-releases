@@ -12,6 +12,14 @@
 
 ---
 
+## 🚀 0.1.16 — 2026-12-31
+
+### ✨ Improved
+- **README flow**: Installation and Quick start now come first, then examples and the full usage guide.
+- **Formatter guide**: new step-by-step section — Ctrl+S auto format, Shift+Alt+F, Command Palette, right-click, before/after example and formatter settings.
+
+---
+
 ## 🚀 0.1.15 — 2026-12-31
 
 ### ➕ Added
