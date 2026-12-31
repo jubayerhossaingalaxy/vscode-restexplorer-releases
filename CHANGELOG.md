@@ -12,6 +12,13 @@
 
 ---
 
+## 🚀 0.1.15 — 2026-12-31
+
+### ➕ Added
+- **Format on save**: pressing Ctrl+S in a `.http` / `.rest` file now auto-formats with the built-in REST Explorer formatter.
+
+---
+
 ## 🚀 0.1.14 — 2026-12-31
 
 ### ➕ Added
